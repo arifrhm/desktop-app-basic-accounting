@@ -1,0 +1,17 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/(dashboard)/budgets/page": "app/(dashboard)/budgets/page.js",
+  "/(dashboard)/contacts/page": "app/(dashboard)/contacts/page.js",
+  "/(dashboard)/audit/page": "app/(dashboard)/audit/page.js",
+  "/(dashboard)/coa/page": "app/(dashboard)/coa/page.js",
+  "/(dashboard)/dashboard/page": "app/(dashboard)/dashboard/page.js",
+  "/(dashboard)/reports/page": "app/(dashboard)/reports/page.js",
+  "/(dashboard)/journals/page": "app/(dashboard)/journals/page.js",
+  "/(dashboard)/organizations/page": "app/(dashboard)/organizations/page.js",
+  "/(dashboard)/budgets/[id]/page": "app/(dashboard)/budgets/[id]/page.js",
+  "/(dashboard)/journals/[id]/page": "app/(dashboard)/journals/[id]/page.js",
+  "/(dashboard)/organizations/[id]/page": "app/(dashboard)/organizations/[id]/page.js",
+  "/(dashboard)/contacts/[id]/page": "app/(dashboard)/contacts/[id]/page.js"
+}

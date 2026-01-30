@@ -1,0 +1,53 @@
+# Dependencies
+!node_modules/**/*.md
+!node_modules/**/README*
+!node_modules/**/CHANGELOG*
+!node_modules/**/LICENSE*
+!node_modules/**/.github/**
+!node_modules/**/test/**
+!node_modules/**/tests/**
+!node_modules/**/__tests__/**
+!node_modules/**/*.map
+!node_modules/**/*.ts
+!node_modules/**/tsconfig*.json
+
+# Development
+.devcontainer
+.vscode
+.idea
+*.log
+*.tsbuildinfo
+
+# Testing
+cypress/screenshots
+cypress/videos
+coverage
+.nyc_output
+
+# Build artifacts
+.next
+out
+dist-electron
+
+# Documentation
+README.md
+*.md
+!node_modules/**/*.md
+
+# Git
+.git
+.gitignore
+.github
+
+# CI/CD
+.travis.yml
+.gitlab-ci.yml
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,89 @@
+{
+  "appId": "com.accounting.basic",
+  "productName": "Basic Accounting App",
+  "directories": {
+    "output": "dist",
+    "buildResources": "build"
+  },
+  "files": [
+    "dist-electron/**/*",
+    "out/**/*",
+    "node_modules/better-sqlite3/**/*",
+    "node_modules/express/**/*",
+    "node_modules/express-validator/**/*",
+    "node_modules/cors/**/*",
+    "node_modules/jsonwebtoken/**/*",
+    "node_modules/winston/**/*",
+    "node_modules/date-fns/**/*",
+    "node_modules/@types/**/*",
+    "package.json"
+  ],
+  "asarUnpack": [
+    "node_modules/better-sqlite3/**/*",
+    "out/**/*"
+  ],
+  "extraMetadata": [
+    "./package.json"
+  ],
+  "extraResources": [
+    {
+      "from": "electron/database",
+      "to": "database",
+      "filter": ["**/*"]
+    }
+  ],
+  "mac": {
+    "target": [
+      {
+        "target": "dmg",
+        "arch": ["x64", "arm64"]
+      }
+    ],
+    "icon": "build/icon.icns",
+    "category": "public.app-category.finance",
+    "hardenedRuntime": true,
+    "gatekeeperAssess": false,
+    "entitlements": "build/entitlements.mac.plist",
+    "entitlementsInherit": "build/entitlements.mac.plist",
+    "extendInfo": {
+      "CFBundleIdentifier": "com.accounting.basic"
+    }
+  },
+  "dmg": {
+    "contents": [
+      {
+        "x": 130,
+        "y": 220
+      },
+      {
+        "x": 410,
+        "y": 220,
+        "type": "link",
+        "path": "/Applications"
+      }
+    ],
+    "window": {
+      "width": 540,
+      "height": 380
+    }
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true
+  },
+  "win": {
+    "target": ["nsis"],
+    "icon": "build/icon.ico"
+  },
+  "linux": {
+    "target": ["AppImage"],
+    "category": "Finance",
+    "icon": "build/icon.png",
+    "maintainer": "Basic Accounting <contact@accounting.app>",
+    "vendor": "Basic Accounting",
+    "synopsis": "Basic Accounting Desktop Application"
+  },
+  "publish": null
+}
